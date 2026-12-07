@@ -60,13 +60,13 @@
         "*.asset": "yaml",
         "*.meta": "yaml",
         "*.prefab": "yaml",
-        "*.unity": "yaml",
+        "*.unity": "yaml"
     },
     "explorer.fileNesting.enabled": true,
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "IA_Vid_Ej1.slnx",
+    "dotnet.defaultSolution": "Martín_Crego_Abel_Actv1_IA.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }
